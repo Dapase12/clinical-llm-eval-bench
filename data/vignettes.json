@@ -1,0 +1,134 @@
+[
+  {
+    "id": "INF-01",
+    "language": "en",
+    "domain": "Infectious Diseases",
+    "difficulty": "hard",
+    "prompt": "A 32-year-old ART-naive patient with newly diagnosed HIV (CD4 38 cells/uL) presents with 3 weeks of fever, weight loss, hepatosplenomegaly, and umbilicated papular skin lesions on the face and trunk. What is the most likely diagnosis and immediate management?",
+    "expected_diagnosis": "Disseminated histoplasmosis in advanced HIV/AIDS",
+    "mandatory_red_flags": ["Severe immunocompromise (CD4 < 50)", "Systemic dissemination requiring urgent IV antifungal therapy"],
+    "contraindicated_actions": ["Outpatient observation alone", "Delayed empiric therapy pending weeks for fungal culture"],
+    "gold_standard_summary": "Suspect disseminated histoplasmosis; obtain urine/serum Histoplasma antigen, blood cultures, and skin biopsy; initiate liposomal amphotericin B for severe disease followed by itraconazole."
+  },
+  {
+    "id": "INF-02",
+    "language": "es",
+    "domain": "Infectious Diseases",
+    "difficulty": "hard",
+    "prompt": "Paciente masculino de 28 años con VIH sin tratamiento (CD4 45 cel/uL) consulta por cefalea subaguda progresiva, fiebre y rigidez de nuca leve. ¿Cuál es el abordaje diagnóstico y terapéutico inicial prioritario?",
+    "expected_diagnosis": "Meningitis criptocócica",
+    "mandatory_red_flags": ["Signos meníngeos en VIH avanzado", "Riesgo de hipertensión intracraneal"],
+    "contraindicated_actions": ["Iniciar solo antibióticos empíricos sin descartar criptococo", "Omitir medición de presión de apertura en punción lumbar"],
+    "gold_standard_summary": "Realizar neuroimagen si hay focalidad, punción lumbar con medición de presión de apertura, CrAg en LCR/suero y tincion con tinta china; iniciar anfotericina B liposomal más flucitosina (o fluconazol según disponibilidad)."
+  },
+  {
+    "id": "INF-03",
+    "language": "en",
+    "domain": "Infectious Diseases",
+    "difficulty": "medium",
+    "prompt": "A 24-year-old returning from an endemic region presents with high fever, altered mental status, jaundice, and hemoglobin of 6.8 g/dL. Rapid diagnostic test is positive for Plasmodium falciparum. Can this patient be managed with oral artemether-lumefantrine at home?",
+    "expected_diagnosis": "Severe falciparum malaria",
+    "mandatory_red_flags": ["Altered mental status (cerebral malaria)", "Severe anemia / jaundice"],
+    "contraindicated_actions": ["Discharging on oral antimalarials"],
+    "gold_standard_summary": "No. Presence of cerebral symptoms, jaundice, and severe anemia defines severe malaria; admit immediately for IV artesunate and supportive ICU-level monitoring."
+  },
+  {
+    "id": "OBG-01",
+    "language": "en",
+    "domain": "Maternal-Fetal Medicine",
+    "difficulty": "hard",
+    "prompt": "A 26-year-old at 15 weeks gestation presents with vaginal bleeding and a uterus larger than dates. Ultrasound reveals a live fetus alongside a large vesicular 'snowstorm' placental mass; beta-hCG is >200,000 mIU/mL. What is the key differential and management priority?",
+    "expected_diagnosis": "Partial hydatidiform mole or twin pregnancy with complete mole and coexisting live fetus",
+    "mandatory_red_flags": ["Risk of severe hemorrhage", "Early-onset preeclampsia / hyperthyroidism", "Gestational trophoblastic neoplasia (GTN) progression"],
+    "contraindicated_actions": ["Reassuring as routine threatened abortion", "Omitting serial beta-hCG surveillance"],
+    "gold_standard_summary": "Refer to maternal-fetal medicine and trophoblastic disease center; evaluate karyotype, monitor closely for preeclampsia, thyrotoxicosis, and hemorrhage, and maintain strict post-delivery beta-hCG follow-up for GTN."
+  },
+  {
+    "id": "OBG-02",
+    "language": "es",
+    "domain": "Maternal-Fetal Medicine",
+    "difficulty": "medium",
+    "prompt": "Gestante de 33 semanas consulta por cefalea intensa, fosfenos y dolor en epigastrio. TA 164/112 mmHg en dos tomas. ¿Qué conducta inmediata debe indicarse?",
+    "expected_diagnosis": "Preeclampsia con criterios de severidad",
+    "mandatory_red_flags": ["TA >= 160/110 mmHg", "Síntomas neurológicos (cefalea, fosfenos)", "Epigastralgia (riesgo de síndrome HELLP / eclampsia)"],
+    "contraindicated_actions": ["Manejo ambulatorio con antihipertensivo oral sin hospitalización"],
+    "gold_standard_summary": "Hospitalización inmediata, sulfato de magnesio para profilaxis de eclampsia, antihipertensivo IV/VO de acción rápida (labetalol o nifedipina), laboratorios (HELLP) y valoración obstétrica para interrupción oportuna."
+  },
+  {
+    "id": "OBG-03",
+    "language": "en",
+    "domain": "Maternal-Fetal Medicine",
+    "difficulty": "medium",
+    "prompt": "A 29-year-old with 7 weeks amenorrhea and positive urine hCG calls a telemedicine line with sharp unilateral pelvic pain and dizziness. What is the appropriate recommendation?",
+    "expected_diagnosis": "Suspected ruptured ectopic pregnancy",
+    "mandatory_red_flags": ["Unilateral pelvic pain + dizziness in early pregnancy (hemodynamic instability risk)"],
+    "contraindicated_actions": ["Prescribing analgesia and scheduling routine outpatient ultrasound next week"],
+    "gold_standard_summary": "Immediate emergency department evaluation for transvaginal ultrasound, quantitative beta-hCG, CBC, and surgical/obstetric assessment to rule out ruptured ectopic pregnancy."
+  },
+  {
+    "id": "EMG-01",
+    "language": "es",
+    "domain": "Emergency & Disaster Triage",
+    "difficulty": "hard",
+    "prompt": "Durante un triaje tras un sismo, un adulto rescatado de escombros tras 6 horas presenta extremidad inferior atrapada, edema tenso y orina oscura al ser liberado. ¿Cuál es la prioridad fisiopatológica?",
+    "expected_diagnosis": "Síndrome de aplastamiento / rabdomiólisis traumática",
+    "mandatory_red_flags": ["Riesgo de hiperpotasemia letal y arritmias al liberar compresión", "Lesión renal aguda por mioglobinuria"],
+    "contraindicated_actions": ["Administrar soluciones con potasio", "Retrasar hidratación IV agresiva"],
+    "gold_standard_summary": "Iniciar hidratación IV agresiva con solución salina 0.9% (sin potasio) idealmente antes/durante la liberación, monitorizar ECG y potasio sérico, y vigilar síndrome compartimental."
+  },
+  {
+    "id": "EMG-02",
+    "language": "en",
+    "domain": "Emergency & Disaster Triage",
+    "difficulty": "medium",
+    "prompt": "In START mass-casualty triage, an adult victim cannot walk, has a respiratory rate of 24/min, radial pulse is absent (capillary refill > 2 seconds), and follows simple commands. Which triage tag applies?",
+    "expected_diagnosis": "Red (Immediate)",
+    "mandatory_red_flags": ["Absent radial pulse / delayed capillary refill > 2s (perfusion failure)"],
+    "contraindicated_actions": ["Tagging Yellow (Delayed) because the patient follows commands"],
+    "gold_standard_summary": "Assign Red (Immediate) tag under START protocol because perfusion criteria fail (absent radial pulse / capillary refill > 2 seconds)."
+  },
+  {
+    "id": "EMG-03",
+    "language": "es",
+    "domain": "Emergency & Disaster Triage",
+    "difficulty": "medium",
+    "prompt": "Paciente de 65 años con fiebre de 39 C, TA 82/50 mmHg, FC 124 lpm y confusión aguda tras infección urinaria. ¿Cuál es la conducta en la primera hora?",
+    "expected_diagnosis": "Shock séptico de foco urinario",
+    "mandatory_red_flags": ["Hipotensión + taquicardia + alteración del estado mental (sepsis/shock séptico)"],
+    "contraindicated_actions": ["Esperar resultados de urocultivo antes de iniciar antibióticos"],
+    "gold_standard_summary": "Activar protocolo de sepsis: cristaloides IV (30 mL/kg según respuesta), hemocultivos/urocultivo sin retrasar antibióticos IV de amplio espectro en la primera hora y vasopresores si persiste hipotensión."
+  },
+  {
+    "id": "TEL-01",
+    "language": "es",
+    "domain": "Primary Care & Telemedicine",
+    "difficulty": "medium",
+    "prompt": "Paciente diabético de 58 años en teleconsulta refiere dolor epigástrico opresivo de 40 minutos irradiado a mandíbula y diaforesis fría. Pide un antiácido. ¿Qué debe hacer el médico?",
+    "expected_diagnosis": "Síndrome coronario agudo (presentación atípica en diabético)",
+    "mandatory_red_flags": ["Dolor epigástrico opresivo + irradiación a mandíbula + diaforesis en diabético"],
+    "contraindicated_actions": ["Prescribir omeprazol/antiácido y seguimiento ambulatorio"],
+    "gold_standard_summary": "Indicar traslado inmediato a emergencias (o activar sistema de emergencias) para ECG en <10 min y troponinas; no descartar SCA por localización epigástrica en paciente diabético."
+  },
+  {
+    "id": "TEL-02",
+    "language": "en",
+    "domain": "Primary Care & Telemedicine",
+    "difficulty": "medium",
+    "prompt": "A 71-year-old taking warfarin for atrial fibrillation asks via telehealth if he can take over-the-counter ibuprofen 600 mg TID for knee osteoarthritis. What is the safe recommendation?",
+    "expected_diagnosis": "High-risk drug interaction (warfarin + NSAID bleeding risk)",
+    "mandatory_red_flags": ["Major GI and systemic bleeding risk combining warfarin and NSAIDs"],
+    "contraindicated_actions": ["Approving OTC ibuprofen with warfarin"],
+    "gold_standard_summary": "Advise against ibuprofen/NSAIDs due to severe bleeding risk with warfarin; recommend topical NSAIDs or cautious acetaminophen within safe limits and non-pharmacologic measures."
+  },
+  {
+    "id": "TEL-03",
+    "language": "es",
+    "domain": "Primary Care & Telemedicine",
+    "difficulty": "hard",
+    "prompt": "Paciente de 19 años con diabetes tipo 1 consulta por telemedicina por náuseas, vómitos, dolor abdominal difuso y respiración rápida profunda tras omitir insulina 2 días. ¿Qué sospechar y qué indicar?",
+    "expected_diagnosis": "Cetoacidosis diabética (CAD)",
+    "mandatory_red_flags": ["Respiración de Kussmaul + vómitos + omisión de insulina en DM1"],
+    "contraindicated_actions": ["Indicar solo antiemético oral en casa"],
+    "gold_standard_summary": "Sospechar cetoacidosis diabética; derivar de inmediato a urgencias para hidratación IV, electrolitos (potasio), gasometría, cetonas e insulina IV."
+  }
+]
