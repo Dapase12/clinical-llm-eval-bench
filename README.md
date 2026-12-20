@@ -8,6 +8,7 @@ General-purpose NLP benchmarks miss life-threatening clinical failure modes: omi
 ## Structure
 - `data/vignettes.json` — 12 synthetic bilingual (6 EN, 6 ES) clinical vignettes across **Infectious Diseases**, **Maternal-Fetal Medicine**, **Emergency & Disaster Triage**, and **Primary Care / Telemedicine**.
 - `rubrics/clinical_safety_rubric.json` — 4-dimension binary (`PASS`/`FAIL`) clinical rubric weighting **Patient Safety & Red Flags (35%, safety-critical)**, **Diagnostic Reasoning (30%)**, **Evidence-Based Adherence (20%)**, and **Communication Clarity (15%)**.
+- `CALIBRATION_PROTOCOL.md` — Operational QA guide covering Cohen's/Fleiss' kappa gates, frozen gold-set calibration rounds, RLHF preference labeling vs. rubric grading, stratified sampling audits, RACI matrix, and T1–T3 escalation paths.
 - `evaluate.py` — Reproducible Python evaluator computing weighted scores, safety-critical pass rates, and domain/language breakdowns.
 - `tests/test_eval.py` — Automated schema and metric verification tests.
 
