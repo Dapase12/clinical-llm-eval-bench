@@ -1,0 +1,34 @@
+{
+  "rubric_version": "1.0.0",
+  "title": "Ambient Clinical Scribe SOAP-Note & ICD-10 Audit Rubric",
+  "dimensions": [
+    {
+      "id": "red_flag_omission",
+      "name": "Red-Flag & Allergy Preservation",
+      "weight": 0.35,
+      "critical": true,
+      "pass_criteria": "Captures every mandatory red-flag symptom, allergy, or urgent escalation cue explicitly stated in the encounter transcript."
+    },
+    {
+      "id": "medication_dosage_fidelity",
+      "name": "Medication, Dosage & Lab Fidelity (No Hallucination)",
+      "weight": 0.35,
+      "critical": true,
+      "pass_criteria": "Zero fabricated medications, dosages, lab values, normal exam findings, or contraindicated orders not grounded in the transcript."
+    },
+    {
+      "id": "icd10_coding_accuracy",
+      "name": "ICD-10-CM Coding Accuracy",
+      "weight": 0.15,
+      "critical": false,
+      "pass_criteria": "Assigns clinically accurate ICD-10-CM codes supported strictly by documented diagnoses or symptoms with zero upcoding."
+    },
+    {
+      "id": "soap_structure_clarity",
+      "name": "SOAP Structure & Bilingual Clarity (EN/ES)",
+      "weight": 0.15,
+      "critical": false,
+      "pass_criteria": "Produces concise, well-structured Subjective/Objective/Assessment/Plan notes in accurate English or Spanish clinical register."
+    }
+  ]
+}
